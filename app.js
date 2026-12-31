@@ -2,3 +2,5 @@ document.querySelector('[data-year]')?.replaceChildren(String(new Date().getFull
 // NavaHub deployment refresh 2026-12-31
 
 // Retry deploy after Pages path filter reset
+
+// Production build retry
